@@ -1,0 +1,48 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Raw dataset
+data/raw_images/*
+
+# Generated dataset features
+output/
+
+# Trained models and MediaPipe task model
+models/*.keras
+models/*.h5
+models/*.task
+
+# Generated evaluation results
+results/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
